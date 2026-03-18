@@ -1,0 +1,16 @@
+C:\Users\pc gold\.gemini\antigravity\scratch\Doctic\src\Doctic.Application\bin\Debug\net9.0\Doctic.Application.deps.json
+C:\Users\pc gold\.gemini\antigravity\scratch\Doctic\src\Doctic.Application\bin\Debug\net9.0\Doctic.Application.dll
+C:\Users\pc gold\.gemini\antigravity\scratch\Doctic\src\Doctic.Application\bin\Debug\net9.0\Doctic.Application.pdb
+C:\Users\pc gold\.gemini\antigravity\scratch\Doctic\src\Doctic.Application\bin\Debug\net9.0\Doctic.Domain.dll
+C:\Users\pc gold\.gemini\antigravity\scratch\Doctic\src\Doctic.Application\bin\Debug\net9.0\Doctic.Domain.pdb
+C:\Users\pc gold\.gemini\antigravity\scratch\Doctic\src\Doctic.Application\obj\Debug\net9.0\Doctic.Application.csproj.AssemblyReference.cache
+C:\Users\pc gold\.gemini\antigravity\scratch\Doctic\src\Doctic.Application\obj\Debug\net9.0\Doctic.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pc gold\.gemini\antigravity\scratch\Doctic\src\Doctic.Application\obj\Debug\net9.0\Doctic.Application.AssemblyInfoInputs.cache
+C:\Users\pc gold\.gemini\antigravity\scratch\Doctic\src\Doctic.Application\obj\Debug\net9.0\Doctic.Application.AssemblyInfo.cs
+C:\Users\pc gold\.gemini\antigravity\scratch\Doctic\src\Doctic.Application\obj\Debug\net9.0\Doctic.Application.csproj.CoreCompileInputs.cache
+C:\Users\pc gold\.gemini\antigravity\scratch\Doctic\src\Doctic.Application\obj\Debug\net9.0\Doctic.Application.sourcelink.json
+C:\Users\pc gold\.gemini\antigravity\scratch\Doctic\src\Doctic.Application\obj\Debug\net9.0\Doctic.A.D6E5AA24.Up2Date
+C:\Users\pc gold\.gemini\antigravity\scratch\Doctic\src\Doctic.Application\obj\Debug\net9.0\Doctic.Application.dll
+C:\Users\pc gold\.gemini\antigravity\scratch\Doctic\src\Doctic.Application\obj\Debug\net9.0\refint\Doctic.Application.dll
+C:\Users\pc gold\.gemini\antigravity\scratch\Doctic\src\Doctic.Application\obj\Debug\net9.0\Doctic.Application.pdb
+C:\Users\pc gold\.gemini\antigravity\scratch\Doctic\src\Doctic.Application\obj\Debug\net9.0\ref\Doctic.Application.dll
